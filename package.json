@@ -1,0 +1,17 @@
+{
+  "name": "dhawq",
+  "version": "2.0.0",
+  "description": "Dhawq: a modern recipe search, bookmark and upload app",
+  "source": "index.html",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir ./dist"
+  },
+  "author": "Motaz Bahaa",
+  "license": "ISC",
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
+    "parcel": "^2.15.0",
+    "sass": "^1.89.0"
+  }
+}
